@@ -17,11 +17,11 @@ repositories {
     mavenLocal()
     maven {
         name = "Fabric"
-        url = uri("https://fabricmc.net")
+        url = "https://fabricmc.net"
     }
     maven {
         name = "Mojang"
-        url = uri("https://minecraft.net")
+        url = "https://minecraft.net"
     }
 }
 
@@ -45,4 +45,3 @@ jar {
         rename { "${it}_${project.archives_base_name}" }
     }
 }
- 
