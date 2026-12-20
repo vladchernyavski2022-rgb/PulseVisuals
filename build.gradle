@@ -6,7 +6,10 @@ plugins {
 sourceCompatibility = JavaVersion.VERSION_21
 targetCompatibility = JavaVersion.VERSION_21
 
-archives_base_name = project.archives_base_name
+base {
+    archivesName = project.archives_base_name
+}
+
 version = project.mod_version
 group = project.maven_group
 
@@ -39,12 +42,6 @@ java {
 
 jar {
     from("LICENSE") {
-        rename it, "LICENSE_${archives_base_name}"
-    }
-}
-
-publishingConvention {
-    registerPublication {
-        it.artifactId = archives_base_name
+        rename { "${it}_${project.archives_base_name}" }
     }
 }
