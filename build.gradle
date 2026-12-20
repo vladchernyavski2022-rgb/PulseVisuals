@@ -17,11 +17,11 @@ repositories {
     mavenLocal()
     maven {
         name = "Fabric"
-        url = "https://fabricmc.net"
+        url = uri("https://fabricmc.net")
     }
     maven {
         name = "Mojang"
-        url = "https://minecraft.net"
+        url = uri("https://minecraft.net")
     }
 }
 
